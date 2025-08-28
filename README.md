@@ -4,6 +4,7 @@ KAIROS AI is a Python-based personal AI assistant with a custom **PyQt5 GUI**.
 It features microphone-based input, real-time speech recognition, and an animated interface.
 
 ---
+![Kairos_AI](assets/kairos.gif)
 
 ## 🚀 Features
 - Modern GUI built with **PyQt5**
